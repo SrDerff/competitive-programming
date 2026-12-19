@@ -15,8 +15,6 @@ int64_t fastpow(int64_t a, int64_t b){
     return result;
 }
 
-
-
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
